@@ -40,12 +40,37 @@ When the same mistake is corrected twice, make it impossible: a type, then a lin
 
 A skill you already have under the same name is never replaced. Delete your own copy to use this one.
 
-## Goes well with
+## Recommended with these
 
-These cover what this package leaves out on purpose, so install them from their authors:
+Our skills cover reviewing and writing. For the rest of the work we use these, from [Matt Pocock's skills](https://github.com/mattpocock/skills) and [pstack](https://github.com/cursor/plugins/tree/main/pstack). They are not part of this package: they come from their authors, so you get their updates.
 
-- [mattpocock/skills](https://github.com/mattpocock/skills): the work before a review, such as `grilling` (settle a plan), `tdd`, `diagnosing-bugs` and `prototype`.
-- [pstack](https://github.com/cursor/plugins/tree/main/pstack): `correct` finds the mistakes agents repeat in a repository and makes each one impossible, and `create-verification-skill` writes a skill that drives your app like a user does. To install one: `npx skills add cursor/plugins/pstack/skills/correct`.
+| When            | Skill                                                                                                                       | What it does                                                                                                                           |
+| --------------- | --------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| Before building | [`grilling`](https://github.com/mattpocock/skills/tree/main/skills/productivity/grilling) (Matt Pocock)                     | Questions you about a plan until nothing important is open.                                                                            |
+| Before building | [`domain-modeling`](https://github.com/mattpocock/skills/tree/main/skills/engineering/domain-modeling) (Matt Pocock)        | Keeps a glossary and records the decisions that are hard to undo.                                                                      |
+| Before building | [`prototype`](https://github.com/mattpocock/skills/tree/main/skills/engineering/prototype) (Matt Pocock)                    | Answers a design question with a throwaway version first.                                                                              |
+| Building        | [`tdd`](https://github.com/mattpocock/skills/tree/main/skills/engineering/tdd) (Matt Pocock)                                | Writes the failing test before the code.                                                                                               |
+| Fixing          | [`diagnosing-bugs`](https://github.com/mattpocock/skills/tree/main/skills/engineering/diagnosing-bugs) (Matt Pocock)        | Reproduces a bug and finds its cause before changing anything.                                                                         |
+| Checking        | [`create-verification-skill`](https://github.com/cursor/plugins/tree/main/pstack/skills/create-verification-skill) (pstack) | Writes a skill for your project that drives the app like a user does. It saves it in `.cursor/skills`, so ask for your agent's folder. |
+| Writing         | [`unslop`](https://github.com/cursor/plugins/tree/main/pstack/skills/unslop) (pstack)                                       | Removes the signs of AI writing from any text.                                                                                         |
+| After a mistake | [`correct`](https://github.com/cursor/plugins/tree/main/pstack/skills/correct) (pstack)                                     | Finds the mistakes agents repeat and makes each one impossible.                                                                        |
+
+Add the ones you want to your `package.json`, and the `skills sync` you already run installs them too:
+
+```json
+"skills": [
+  {
+    "source": "mattpocock/skills",
+    "skills": ["grilling", "domain-modeling", "prototype", "tdd", "diagnosing-bugs"]
+  },
+  {
+    "source": "cursor/plugins/pstack/skills",
+    "skills": ["create-verification-skill", "unslop", "correct"]
+  }
+]
+```
+
+`skills-lock.json` records the exact commit of each, so they change only when you run `npx skills update`. The pstack ones run only when you call them by name, such as `/correct`.
 
 ## Working on the skills
 
