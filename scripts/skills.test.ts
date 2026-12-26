@@ -21,7 +21,7 @@ const field = (text: string, key: string): string =>
 	new RegExp(String.raw`^---\n[\s\S]*?^${key}: (?<value>.+)$[\s\S]*?^---$`, 'mu').exec(text)?.groups?.['value'] ?? '';
 
 describe('README', () => {
-	it('lists exactly the skills in the package', () => {
+	it('lists exactly the skills in the repository', () => {
 		const listed = readme
 			.matchAll(/^\| \[`(?<name>[^`]+)`\]/gmu)
 			.map((match) => match.groups?.['name'] ?? '')
@@ -67,7 +67,7 @@ for (const name of names) {
 			);
 		});
 
-		it('names only skills from this package', () => {
+		it('names only skills from this repository', () => {
 			const used = skill
 				.matchAll(/`(?<other>[a-z-]+)` skill\b/gu)
 				.map((match) => match.groups?.['other'] ?? '')

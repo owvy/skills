@@ -12,17 +12,15 @@
 
 ## Install
 
+They install from this repository with the [skills CLI](https://github.com/vercel-labs/skills). There is no npm package.
+
 ```sh
-npm install --save-dev @owvy/skills skills
+npx skills add owvy/skills
 ```
 
-The [skills CLI](https://github.com/vercel-labs/skills) copies them to where your agent looks. Put it in the `prepare` script of your `package.json`, so they update with the package:
+It asks which skills you want and for which agents, and copies them into your project. To choose without questions: `npx skills add owvy/skills --skill ux-writing -a claude-code -y`.
 
-```json
-"prepare": "skills sync --copy --no-gitignore -a claude-code -y"
-```
-
-Name your agents with `-a`, and commit the skills and `skills-lock.json` it writes: in CI the CLI fails when that file is out of date. That way everyone gets the same skills and sees their changes in pull requests. To leave a skill out, add `--exclude @owvy/skills#sell-the-gain`. The CLI sends anonymous usage data unless `DISABLE_TELEMETRY=1` is set.
+Commit the skills and the `skills-lock.json` it writes, which records the exact commit they came from. They change only when you run `npx skills update`, so you see each change in a pull request.
 
 ## Make them fit your project
 
@@ -38,11 +36,11 @@ Before marking a pull request ready, load and complete `staff-code-review`, `clu
 When the same mistake is corrected twice, make it impossible: a type, then a lint rule, then a test, and docs last.
 ```
 
-A skill you already have under the same name is never replaced. Delete your own copy to use this one.
+Installing replaces a skill you already have under the same name. If you want to keep yours, leave that one out with `--skill`.
 
 ## Recommended with these
 
-Our skills cover reviewing and writing. For the rest of the work we use these, from [Matt Pocock's skills](https://github.com/mattpocock/skills) and [pstack](https://github.com/cursor/plugins/tree/main/pstack). They are not part of this package: they come from their authors, so you get their updates.
+Our skills cover reviewing and writing. For the rest of the work we use these, from [Matt Pocock's skills](https://github.com/mattpocock/skills) and [pstack](https://github.com/cursor/plugins/tree/main/pstack). They are not copied here: they come from their authors, so you get their updates.
 
 | When            | Skill                                                                                                                       | What it does                                                                                                                           |
 | --------------- | --------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
@@ -57,25 +55,17 @@ Our skills cover reviewing and writing. For the rest of the work we use these, f
 
 For releases, [@owvy/ship](https://github.com/owvy/ship#agent-skills) brings its own skills (`release-notes`, `release-screenshots` and `ship-deploy`), because they describe its commands.
 
-Add the ones you want to your `package.json`, and the `skills sync` you already run installs them too:
+Install the ones you want the same way:
 
-```json
-"skills": [
-  {
-    "source": "mattpocock/skills",
-    "skills": ["grilling", "domain-modeling", "prototype", "tdd", "diagnosing-bugs"]
-  },
-  {
-    "source": "cursor/plugins/pstack/skills",
-    "skills": ["create-verification-skill", "unslop", "correct"]
-  }
-]
+```sh
+npx skills add mattpocock/skills --skill grilling domain-modeling prototype tdd diagnosing-bugs
+npx skills add cursor/plugins/pstack/skills --skill create-verification-skill unslop correct
 ```
 
-`skills-lock.json` records the exact commit of each. Commit it with the skills, then run `npx skills update` when you want newer versions. The pstack ones run only when you call them by name, such as `/correct`.
+The pstack ones run only when you call them by name, such as `/correct`.
 
 ## Working on the skills
 
-One folder per skill in `skills/`. `npm test` checks names, descriptions and links, and that no skill mentions one particular app. `npm run test:dist` installs the packed package in a new app with `skills sync`. Use Node 22.18 or later.
+One folder per skill in `skills/`. `npm test` checks names, descriptions and links, and that no skill mentions one particular app. `npm run test:dist` installs them in a new app with the skills CLI. Use Node 22.18 or later.
 
 Some skills build on other people's work. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

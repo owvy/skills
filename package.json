@@ -1,44 +1,19 @@
 {
   "name": "@owvy/skills",
-  "description": "Agent skills for careful work: strict code review, usability review, UX writing, selling copy and review scores",
-  "version": "0.1.0",
+  "private": true,
+  "description": "Tools that check the skills in this repository. The skills install from GitHub, not from npm",
   "license": "MIT",
-  "author": "owvy (https://github.com/owvy)",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/owvy/skills.git"
   },
-  "homepage": "https://github.com/owvy/skills#readme",
-  "bugs": "https://github.com/owvy/skills/issues",
-  "keywords": [
-    "agent-skills",
-    "skills",
-    "claude-code",
-    "code-review",
-    "ux-writing"
-  ],
   "type": "module",
-  "exports": {
-    "./package.json": "./package.json"
-  },
-  "files": [
-    "skills",
-    "README.md",
-    "CHANGELOG.md",
-    "LICENSE",
-    "THIRD_PARTY_NOTICES.md"
-  ],
   "scripts": {
     "test": "vitest run",
-    "test:dist": "node scripts/test-package.ts",
+    "test:dist": "node scripts/test-install.ts",
     "lint": "eslint . --max-warnings=0 && prettier --check .",
     "format": "prettier --write . && eslint --fix .",
-    "typecheck": "tsc -p tsconfig.json",
-    "prepublishOnly": "npm run lint && npm run typecheck && npm test && npm run test:dist"
-  },
-  "publishConfig": {
-    "access": "public",
-    "registry": "https://registry.npmjs.org/"
+    "typecheck": "tsc -p tsconfig.json"
   },
   "devDependencies": {
     "@owvy/config": "^0.2.0",
