@@ -23,7 +23,7 @@ The [skills CLI](https://github.com/vercel-labs/skills) copies them to where you
 "prepare": "skills sync --copy --no-gitignore -a claude-code -y"
 ```
 
-Name your agents with `-a`, and commit the files it writes, so everyone gets the same skills and sees their changes in pull requests. To leave a skill out, add `--exclude @owvy/skills#sell-the-gain`. The CLI sends anonymous usage data unless `DISABLE_TELEMETRY=1` is set.
+Name your agents with `-a`, and commit the skills and `skills-lock.json` it writes: in CI the CLI fails when that file is out of date. That way everyone gets the same skills and sees their changes in pull requests. To leave a skill out, add `--exclude @owvy/skills#sell-the-gain`. The CLI sends anonymous usage data unless `DISABLE_TELEMETRY=1` is set.
 
 ## Make them fit your project
 

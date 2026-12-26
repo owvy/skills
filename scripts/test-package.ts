@@ -50,6 +50,7 @@ try {
 		'sync',
 		'--copy',
 		'--no-gitignore',
+		'--no-frozen-lockfile', // in CI the CLI refuses to add skills to the lock
 		'-a',
 		'claude-code',
 		'-y',
