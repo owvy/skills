@@ -70,7 +70,7 @@ Add the ones you want to your `package.json`, and the `skills sync` you already 
 ]
 ```
 
-`skills-lock.json` records the exact commit of each, so they change only when you run `npx skills update`. The pstack ones run only when you call them by name, such as `/correct`.
+`skills-lock.json` records the exact commit of each. Commit it with the skills, then run `npx skills update` when you want newer versions. The pstack ones run only when you call them by name, such as `/correct`.
 
 ## Working on the skills
 
