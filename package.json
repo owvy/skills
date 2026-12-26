@@ -1,0 +1,28 @@
+{
+  "name": "@owvy/skills",
+  "private": true,
+  "description": "Tools that check the skills in this repository. The skills install from GitHub, not from npm",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/owvy/skills.git"
+  },
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "test:dist": "node scripts/test-install.ts",
+    "lint": "eslint . --max-warnings=0 && prettier --check .",
+    "format": "prettier --write . && eslint --fix .",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "devDependencies": {
+    "@owvy/config": "^0.2.0",
+    "@types/node": "^24.0.0",
+    "eslint": "^10.14.0",
+    "prettier": "^3.5.3",
+    "skills": "^1.12.2",
+    "typescript": "~6.0.0",
+    "vitest": "^5.1.2"
+  },
+  "prettier": "@owvy/config/prettier"
+}
