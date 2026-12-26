@@ -1,0 +1,5 @@
+{
+  "extends": "@owvy/config/tsconfig/base.json",
+  "compilerOptions": { "lib": ["ES2023", "ESNext.Iterator"], "types": ["node"] },
+  "include": ["scripts"]
+}
