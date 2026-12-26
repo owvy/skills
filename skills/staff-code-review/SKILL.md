@@ -13,6 +13,8 @@ Review the change as the engineer who will run it for years. Read every changed 
 2. Compare against the base branch the pull request names, or the default branch.
 3. State the changed behaviour as inputs, state changes, outputs, failures and who is affected. Follow that path from the entry point to storage and back.
 
+4. Compare that with what was asked: the issue, the spec or the pull request description. Something asked for and missing, or done differently, is a finding.
+
 Done when you can say, in two sentences, what the change does and what must stay true.
 
 ## 2. Look for what breaks
@@ -30,7 +32,7 @@ Done when you can say, in two sentences, what the change does and what must stay
 
 A breach of a rule the project wrote down is **blocking**, whether or not a tool catches it. Cite the file and section. If the code and a doc disagree, say which one looks stale; never pick one silently.
 
-If the broken rule is one only people remember, or the same finding came up in an earlier review, add an optional finding that proposes the check that would stop it (the `prevent-repeats` skill).
+If the broken rule is one only people remember, or the same finding came up in an earlier review, add an optional finding that proposes the type, lint rule or test that would stop it.
 
 ## 4. Check the tests
 

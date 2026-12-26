@@ -2,12 +2,12 @@
 
 Parts of these skills are adapted from the projects below, all under the MIT licence printed at the end.
 
-| Skill                                                         | Draws on                                                                 | Copyright                                                            |
-| ------------------------------------------------------------- | ------------------------------------------------------------------------ | -------------------------------------------------------------------- |
-| `staff-code-review` ("Prove each finding"), `prevent-repeats` | [pstack](https://github.com/cursor/plugins/tree/main/pstack)             | © 2026 Lauren Tan                                                    |
-| `ux-writing`                                                  | [better-writing](https://github.com/jakubkrehel/skills)                  | © 2026 Jakub Krehel                                                  |
-| `ux-writing`                                                  | [ux-writing-skill](https://github.com/content-designer/ux-writing-skill) | © 2026 Christopher Greer                                             |
-| `ux-writing`                                                  | [ux-microcopy-audit](https://github.com/markj81/ux-writing)              | markj81 (the README names the MIT licence; there is no licence file) |
+| Skill                                      | Draws on                                                                 | Copyright                                                            |
+| ------------------------------------------ | ------------------------------------------------------------------------ | -------------------------------------------------------------------- |
+| `staff-code-review` ("Prove each finding") | [pstack](https://github.com/cursor/plugins/tree/main/pstack)             | © 2026 Lauren Tan                                                    |
+| `ux-writing`                               | [better-writing](https://github.com/jakubkrehel/skills)                  | © 2026 Jakub Krehel                                                  |
+| `ux-writing`                               | [ux-writing-skill](https://github.com/content-designer/ux-writing-skill) | © 2026 Christopher Greer                                             |
+| `ux-writing`                               | [ux-microcopy-audit](https://github.com/markj81/ux-writing)              | markj81 (the README names the MIT licence; there is no licence file) |
 
 ```text
 MIT License

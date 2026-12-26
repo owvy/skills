@@ -8,7 +8,6 @@
 | [`clueless-user-review`](skills/clueless-user-review/SKILL.md) | Walks a feature as someone who isn't good with software, and says where they get stuck.                 |
 | [`ux-writing`](skills/ux-writing/SKILL.md)                     | Writes and reviews buttons, errors, empty states, confirmations and their translations.                 |
 | [`review-score`](skills/review-score/SKILL.md)                 | Ends every review with an honest score out of 10. A pull request is ready when the lowest is 8 or more. |
-| [`prevent-repeats`](skills/prevent-repeats/SKILL.md)           | Turns a mistake that happened twice into a type, lint rule or test that makes it impossible.            |
 | [`sell-the-gain`](skills/sell-the-gain/SKILL.md)               | Writes selling copy that opens with the buyer's pain or gain, shows the feature as proof, and is true.  |
 
 ## Install
@@ -36,10 +35,17 @@ To have reviews run without asking, add this to `AGENTS.md`:
 
 ```md
 Before marking a pull request ready, load and complete `staff-code-review`, `clueless-user-review` and `ux-writing`, and put their scores in the description (`review-score`).
-When a mistake is corrected twice, follow `prevent-repeats`.
+When the same mistake is corrected twice, make it impossible: a type, then a lint rule, then a test, and docs last.
 ```
 
 A skill you already have under the same name is never replaced. Delete your own copy to use this one.
+
+## Goes well with
+
+These cover what this package leaves out on purpose, so install them from their authors:
+
+- [mattpocock/skills](https://github.com/mattpocock/skills): the work before a review, such as `grilling` (settle a plan), `tdd`, `diagnosing-bugs` and `prototype`.
+- [pstack](https://github.com/cursor/plugins/tree/main/pstack): `correct` finds the mistakes agents repeat in a repository and makes each one impossible, and `create-verification-skill` writes a skill that drives your app like a user does. To install one: `npx skills add cursor/plugins/pstack/skills/correct`.
 
 ## Working on the skills
 

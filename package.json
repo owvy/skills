@@ -1,6 +1,6 @@
 {
   "name": "@owvy/skills",
-  "description": "Agent skills for careful work: strict code review, usability review, UX writing, selling copy, review scores and checks that stop repeated mistakes",
+  "description": "Agent skills for careful work: strict code review, usability review, UX writing, selling copy and review scores",
   "version": "0.1.0",
   "license": "MIT",
   "author": "owvy (https://github.com/owvy)",
