@@ -55,6 +55,8 @@ Our skills cover reviewing and writing. For the rest of the work we use these, f
 | Writing         | [`unslop`](https://github.com/cursor/plugins/tree/main/pstack/skills/unslop) (pstack)                                       | Removes the signs of AI writing from any text.                                                                                         |
 | After a mistake | [`correct`](https://github.com/cursor/plugins/tree/main/pstack/skills/correct) (pstack)                                     | Finds the mistakes agents repeat and makes each one impossible.                                                                        |
 
+For releases, [@owvy/ship](https://github.com/owvy/ship#agent-skills) brings its own skills (`release-notes`, `release-screenshots` and `ship-deploy`), because they describe its commands.
+
 Add the ones you want to your `package.json`, and the `skills sync` you already run installs them too:
 
 ```json
