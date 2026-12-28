@@ -23,6 +23,8 @@ If there is no such file, start it from [facts-template.md](facts-template.md). 
 6. **Check every claim** against the next section.
 7. **Ask "so what?"** after each sentence, as the buyer. A sentence that only says what the product has becomes what changes in their day, or goes.
 
+For a landing page, deck or video, also follow [pages.md](pages.md): its length, numbers, pictures and price.
+
 | Lists the feature                          | Sells the gain                                   |
 | ------------------------------------------ | ------------------------------------------------ |
 | Online booking with real-time availability | Booked at 11 pm, while you slept.                |
@@ -33,9 +35,10 @@ If there is no such file, start it from [facts-template.md](facts-template.md). 
 A gain is a promise, so it happens in the product today.
 
 - **Check each claim** in the code, the docs or the running app. A planned feature, or one behind a setting that is off, isn't a claim.
+- **A picture is a claim too.** A drawing or screenshot shows what the product shows today.
 - **Say who does the work.** If a person presses send, the text doesn't suggest the product does it alone.
 - **Numbers have a source** you opened and read, named beside the number. Research about other people backs the pain. It never becomes this product's result.
-- **The product's own results** need a real customer who measured them. Until then, be bold about what it does and leave out what nobody has measured.
+- **The product's own results** need a real customer who measured them. Until then, be bold about what it does and leave out what nobody has measured. Leave it out silently: "nobody can promise more bookings" plants the doubt. A limit the buyer will run into is different, and is said plainly.
 - **Quotes and customers are real,** or they aren't there.
 
 ## Then the words
