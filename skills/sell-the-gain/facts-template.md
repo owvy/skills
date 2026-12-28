@@ -22,6 +22,10 @@
 - <What depends on a setting or a plan.>
 - <What it never does, so no text suggests it.>
 
+## What it costs
+
+<What is free, what comes after it, and what happens to their work if they don't pay. If it isn't decided, say so here.>
+
 ## Numbers we may use
 
 | Number   | Say it as                             | Source                            | Read on |
