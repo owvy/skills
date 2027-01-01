@@ -10,6 +10,18 @@
 
 <The one gain to open with by default, in one sentence, and why buyers care about it first.>
 
+<Heard back from a real buyer, with who and when, or "a guess, not yet tested".>
+
+## How we say it
+
+- **The line:** <ten words or fewer, no feature name, used everywhere>
+- **How it works, in one sentence:** <what the buyer does and sees>
+- **The question to open with out loud:** <one they answer from their own life>
+
+| Kind of buyer | Their example of the same gain |
+| ------------- | ------------------------------ |
+| <buyer>       | <who, where, what they get>    |
+
 ## Pains, gains and proof
 
 | The pain, in the buyer's words | Gain to open with           | Proof to show after        |

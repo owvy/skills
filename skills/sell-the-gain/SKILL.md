@@ -1,6 +1,6 @@
 ---
 name: sell-the-gain
-description: Sell a product by opening with the buyer's pain or gain and showing the feature as proof, with claims that are true today. Use before writing or reviewing a landing page, pitch, sales email or message, social post, ad, invite, deck or video.
+description: Sell a product by opening with the buyer's pain or gain and showing the feature as proof, with claims that are true today. Use before writing or reviewing a landing page, pitch, sales email or message, social post, ad, invite, deck or video, and when someone can't say in a sentence what the product is or why to buy it.
 ---
 
 # Sell the gain
@@ -12,6 +12,17 @@ People pay to lose a pain or to gain something they can feel. They don't pay for
 The method is here. The facts belong to the project: who buys, their pains, the lead gain, what the product really does, and which numbers may be used. Read them from `docs/selling.md`, or wherever `AGENTS.md` or `CLAUDE.md` says they are.
 
 If there is no such file, start it from [facts-template.md](facts-template.md). Fill in what the code and docs prove, and ask the person for the rest in one message. Buyers' pains come from real buyers, so never make one up.
+
+## Find the lead gain
+
+A list of features is what comes out when the gain hasn't been found yet. If the facts have no lead gain, or the person can't explain the product in one breath, find it before writing anything:
+
+1. **Write the buyer's day without the product.** What do they miss, lose, wait for, chase or do twice? Look for the moment they would tell a friend about.
+2. **Turn each one into what they get back,** as something they can see or feel, not something the product has: "you see the half of the day you missed", not "shared albums".
+3. **Pick the one that is true for nearly every buyer and a little surprising to hear.** The strongest gain names a loss they had stopped noticing. A gain that fits any product in the category ("save time", "all in one place") isn't found yet.
+4. **Say it to a real buyer and watch.** "Oh, that's true" means found. A polite nod means keep looking. Until a buyer has said it back, the facts file marks it as a guess.
+
+Then write it as **one line**, and one example for each kind of buyer: the line stays the same everywhere, the example changes. When the piece is spoken, such as the answer to "so what is it?", follow [say-it.md](say-it.md).
 
 ## Steps
 
