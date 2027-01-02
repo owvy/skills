@@ -2,14 +2,15 @@
 
 [Agent skills](https://agentskills.io) for careful work, for any project and any coding agent that reads them (Claude Code, Cursor, Codex and others).
 
-| Skill                                                          | What it does                                                                                                                                        |
-| -------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [`staff-code-review`](skills/staff-code-review/SKILL.md)       | Reviews a change like the engineer who has to run it, and proves each bug by running something.                                                     |
-| [`clueless-user-review`](skills/clueless-user-review/SKILL.md) | Walks a feature as someone who isn't good with software, and says where they get stuck.                                                             |
-| [`ux-writing`](skills/ux-writing/SKILL.md)                     | Writes and reviews buttons, errors, empty states, confirmations and their translations.                                                             |
-| [`review-score`](skills/review-score/SKILL.md)                 | Ends every review with an honest score out of 10. A pull request is ready when the lowest is 8 or more.                                             |
-| [`sell-the-gain`](skills/sell-the-gain/SKILL.md)               | Finds the gain a buyer feels, says it in one line and out loud, then shows the feature as proof. Every claim is true.                               |
-| [`team-workshop`](skills/team-workshop/SKILL.md)               | Has a small company team of sub-agents think alone, grill each other with evidence, and report one recommendation. Also answers a list of comments. |
+| Skill                                                          | What it does                                                                                                                                            |
+| -------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [`staff-code-review`](skills/staff-code-review/SKILL.md)       | Reviews a change like the engineer who has to run it, and proves each bug by running something.                                                         |
+| [`clueless-user-review`](skills/clueless-user-review/SKILL.md) | Walks a feature as someone who isn't good with software, and says where they get stuck.                                                                 |
+| [`ux-writing`](skills/ux-writing/SKILL.md)                     | Writes and reviews buttons, errors, empty states, confirmations and their translations.                                                                 |
+| [`review-score`](skills/review-score/SKILL.md)                 | Ends every review with an honest score out of 10. A pull request is ready when the lowest is 8 or more.                                                 |
+| [`sell-the-gain`](skills/sell-the-gain/SKILL.md)               | Finds the gain a buyer feels, says it in one line and out loud, then shows the feature as proof. Every claim is true.                                   |
+| [`test-checkup`](skills/test-checkup/SKILL.md)                 | Once in a while, breaks the code to see which tests notice, and reports which to fix, speed up, merge, move or delete. Changes nothing until you agree. |
+| [`team-workshop`](skills/team-workshop/SKILL.md)               | Has a small company team of sub-agents think alone, grill each other with evidence, and report one recommendation. Also answers a list of comments.     |
 
 ## Install
 

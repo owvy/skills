@@ -2,12 +2,14 @@
 
 Parts of these skills are adapted from the projects below, all under the MIT licence printed at the end.
 
-| Skill                                      | Draws on                                                                 | Copyright                                                            |
-| ------------------------------------------ | ------------------------------------------------------------------------ | -------------------------------------------------------------------- |
-| `staff-code-review` ("Prove each finding") | [pstack](https://github.com/cursor/plugins/tree/main/pstack)             | © 2026 Lauren Tan                                                    |
-| `ux-writing`                               | [better-writing](https://github.com/jakubkrehel/skills)                  | © 2026 Jakub Krehel                                                  |
-| `ux-writing`                               | [ux-writing-skill](https://github.com/content-designer/ux-writing-skill) | © 2026 Christopher Greer                                             |
-| `ux-writing`                               | [ux-microcopy-audit](https://github.com/markj81/ux-writing)              | markj81 (the README names the MIT licence; there is no licence file) |
+| Skill                                      | Draws on                                                                                                  | Copyright                                                            |
+| ------------------------------------------ | --------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------- |
+| `staff-code-review` ("Prove each finding") | [pstack](https://github.com/cursor/plugins/tree/main/pstack)                                              | © 2026 Lauren Tan                                                    |
+| `test-checkup`                             | [test-audit](https://github.com/openclaw/openclaw/tree/main/.agents/skills/test-audit)                    | © 2026 OpenClaw Foundation                                           |
+| `test-checkup`                             | [test-audit](https://github.com/mblode/agent-skills/tree/main/skills/test-audit), adapted from OpenClaw's | © 2026 Matthew Blode                                                 |
+| `ux-writing`                               | [better-writing](https://github.com/jakubkrehel/skills)                                                   | © 2026 Jakub Krehel                                                  |
+| `ux-writing`                               | [ux-writing-skill](https://github.com/content-designer/ux-writing-skill)                                  | © 2026 Christopher Greer                                             |
+| `ux-writing`                               | [ux-microcopy-audit](https://github.com/markj81/ux-writing)                                               | markj81 (the README names the MIT licence; there is no licence file) |
 
 ```text
 MIT License
